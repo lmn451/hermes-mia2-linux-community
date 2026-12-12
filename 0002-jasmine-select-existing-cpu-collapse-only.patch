@@ -1,0 +1,44 @@
+--- a/arch/arm64/boot/dts/qcom/sdm660-xiaomi-jasmine.dts
++++ b/arch/arm64/boot/dts/qcom/sdm660-xiaomi-jasmine.dts
+@@ -629,3 +629,41 @@
+ 
+ 	status = "okay";
+ };
++
++/*
++ * Local Mi A2 diagnostic candidate: retain existing CPU power-collapse only.
++ * Exclude inherited retention/cluster requests pending firmware validation.
++ * No replacement PSCI values or shared SDM630/SDM660 definitions are added.
++ */
++&cpu0 {
++	cpu-idle-states = <&perf_cpu_sleep_1>;
++};
++
++&cpu1 {
++	cpu-idle-states = <&perf_cpu_sleep_1>;
++};
++
++&cpu2 {
++	cpu-idle-states = <&perf_cpu_sleep_1>;
++};
++
++&cpu3 {
++	cpu-idle-states = <&perf_cpu_sleep_1>;
++};
++
++&cpu4 {
++	cpu-idle-states = <&pwr_cpu_sleep_1>;
++};
++
++&cpu5 {
++	cpu-idle-states = <&pwr_cpu_sleep_1>;
++};
++
++&cpu6 {
++	cpu-idle-states = <&pwr_cpu_sleep_1>;
++};
++
++&cpu7 {
++	cpu-idle-states = <&pwr_cpu_sleep_1>;
++};
++
