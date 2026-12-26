@@ -1,8 +1,16 @@
 # Mi A2 Linux community
 
-Two kernel patches and read-only tools for investigating a Xiaomi Mi A2
+Two kernel patches and host tools for investigating a Xiaomi Mi A2
 (Jasmine) running postmarketOS as a small Linux host. The tools work independently
 of the patches. This source preview includes no installer, device image or firmware.
+
+## Storage, terminal sessions and GPU checks
+
+[Field notes and commands](FIELD-NOTES.md) cover read-only eMMC and journal
+measurements, tmpfs test directories, reusable tmux sessions and two
+Adreno 512 correctness probes. The examples distinguish a fresh launch from
+reconnecting to an existing chat. No changes to the kernel are required
+for these tools.
 
 ## Investigate Wi-Fi drops
 
